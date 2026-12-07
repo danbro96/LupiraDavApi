@@ -1,6 +1,6 @@
 # LupiraDavApi
 
-The Lupira platform's **CalDAV/CardDAV gateway**: one stateless .NET 10 service that serves phones and
+The Lupira platform's **CalDAV/CardDAV gateway**: one stateless .NET 11 service that serves phones and
 desktops (iOS/macOS, Android via DAVx5, Thunderbird) a **single unified DAV account** — VEVENT calendars,
 VTODO task lists, and address books — by translating the DAV protocol onto the LAN-only
 [`/dav-backend` contract](docs/dav-backend-contract.md) of three domain services:

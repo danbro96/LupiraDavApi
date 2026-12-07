@@ -1,5 +1,5 @@
 # Reference Compose stack for LupiraDavApi.
-# One stateless .NET 10 service — NO database. A CalDAV/CardDAV protocol gateway over the three
+# One stateless .NET 11 service — NO database. A CalDAV/CardDAV protocol gateway over the three
 # /dav-backend upstreams (cal = VEVENT, tasks = VTODO, contact = vCard) reached over the LAN.
 #
 # Every host, port, and identity-provider URL below is an OVERRIDABLE SAMPLE wired to a ${VAR:-default}
